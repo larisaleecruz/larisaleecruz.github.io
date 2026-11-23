@@ -25,7 +25,7 @@ These seabirds are particular in that their feathers are not quite water proof a
 <div style="clear: both;"></div>
 
 This species, as many other seabirds, is long lived, so trade-offs between current and future reproduction (i. e. survival) may exist. For example, a female frigatebird may decide to also desert the chick if the cost of raising it after the male’s desertion is such that risks her survival and thus her chances of breeding in the future. <br><br>
-*My research was to study if this increased effort by the female had a cost*, for instance in a reduction on her body mass.
+My research was to study if this increased effort by the female had a cost, for instance in a reduction on her body mass.
 
 <figure class="image-left">
     <img src="/Figures/frigate_scale.jpg">
@@ -51,7 +51,7 @@ Later on, I did my PhD at the [School of Biological Sciences](https://biological
     </figcaption>
 </figure>
 
-However, during my first field season, we realized that BFB breeding numbers in all the islands we visited were much lower than what had been reported 20 years before. This was confirmed by several researchers that had carried out research in the Galápagos for more than a decade; some of them also told me about an apparent lower breeding success. This was even more striking considering that the BFB population in the Galápagos was considered one of the largest for the species in the world. Thus, my research question turned to exploring the *potential causes that could have led to this decline on the BFB*. We focused on two (not mutually exclusive) possible causes: (1) low reproductive success related to poor feeding conditions and (2) poor health. Because of its isolation, many of the animal populations in the Galápagos are vulnerable to pathogens that have been later introduced, such as avian pox. Thus, we were also interested in screening for the presence of parasites. 
+However, during my first field season, we realized that BFB breeding numbers in all the islands we visited were much lower than what had been reported 20 years before. This was confirmed by several researchers that had carried out research in the Galápagos for more than a decade; some of them also told me about an apparent lower breeding success. This was even more striking considering that the BFB population in the Galápagos was considered one of the largest for the species in the world. Thus, my research question turned to exploring the potential causes that could have led to this decline on the BFB. We focused on two (not mutually exclusive) possible causes: (1) low reproductive success related to poor feeding conditions and (2) poor health. Because of its isolation, many of the animal populations in the Galápagos are vulnerable to pathogens that have been later introduced, such as avian pox. Thus, we were also interested in screening for the presence of parasites. 
 <div style="clear: both;"></div>
 
 I carried fieldwork during three consecutive breeding seasons recording provisioning behaviour to the chicks and reproductive success in two colonies in the archipelago. We also sampled birds to assess their health status and screen for parasites. 
