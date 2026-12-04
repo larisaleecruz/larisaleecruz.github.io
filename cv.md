@@ -51,10 +51,12 @@ permalink: /cv/
 
 ## Other courses
 <p>
-Data toolbox for reproducible research in computational Ecology, FRB- CESAB, Montpellier, France <div class = "gray-font">(2023)</div> 
-Field Methods in Tropical Ecology and Conservation, Los Guatuzos, Nicaragua. University of Missouri at St. Louis, St Louis Zoo <div class = "gray-font">(2005)</div> 
-Diploma in public science communication. Universidad Nacional Autónoma de México, Mexico <div class = "gray-font">(2003)</div>
-</p>
+<span>Data toolbox for reproducible research in computational Ecology, FRB- CESAB, Montpellier, France <div class = "gray-font">(2023)</div></span> 
+<span>Field Methods in Tropical Ecology and Conservation, Los Guatuzos, Nicaragua. University of Missouri at St. Louis, St Louis Zoo <div class = "gray-font">(2005)</div></span>
+<span>Diploma in public science communication. Universidad Nacional Autónoma de México, Mexico <div class = "gray-font">(2003)</div>
+</span></p
 
 ## Languages
-Spanish (native), English (fluent), French (fluent)
+<span>Spanish <div class = "gray-font">(native)</div>, 
+English <div class = "gray-font">(fluent)</div>, 
+French <div class = "gray-font">(fluent)</div></span>
