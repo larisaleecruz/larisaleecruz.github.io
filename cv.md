@@ -49,4 +49,12 @@ permalink: /cv/
 <h3 class="job-title">Bsc in Biology </h3>
 <div class="gray-italic">Universidad Nacional Autónoma de México, Mexico City, Mexico (1996-2001) </div>
 
+## Other courses
+Data toolbox for reproducible research in computational Ecology, FRB- CESAB, Montpellier, France <div class = "gray-font">(2023)</div> 
+Field Methods in Tropical Ecology and Conservation, Los Guatuzos, Nicaragua. University of Missouri at St. Louis, St Louis Zoo <div class = "gray-font">(2005)</div> 
+Diploma in public science communication. Universidad Nacional Autónoma de México, Mexico <div class = "gray-font">(2003)</div>
+
+## Languages
+Spanish (native), English (fluent), French (fluent)
+
 
