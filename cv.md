@@ -47,7 +47,7 @@ permalink: /cv/
 <div class="gray-italic">University of Leeds, Leeds, United Kingdom (2006-2010) </div>
 
 <h3 class="job-title">Bsc in Biology </h3>
-<div class="gray-italic">Universidad Nacional Autónoma de México, Mexico City, Mexico (1996-2001) </div>
+<div class="gray-italic">Universidad Nacional Autónoma de México, Mexico City, Mexico (1996-2001) </div><br>
 
 ## Other courses
 <span>Data toolbox for reproducible research in computational Ecology, FRB- CESAB, Montpellier, France </span>
