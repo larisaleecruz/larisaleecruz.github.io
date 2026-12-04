@@ -50,13 +50,13 @@ permalink: /cv/
 <div class="gray-italic">Universidad Nacional Autónoma de México, Mexico City, Mexico (1996-2001) </div>
 
 ## Other courses
-<p>
-<span>Data toolbox for reproducible research in computational Ecology, FRB- CESAB, Montpellier, France <div class = "gray-font">(2023)</div></span> 
-<span>Field Methods in Tropical Ecology and Conservation, Los Guatuzos, Nicaragua. University of Missouri at St. Louis, St Louis Zoo <div class = "gray-font">(2005)</div></span>
-<span>Diploma in public science communication. Universidad Nacional Autónoma de México, Mexico <div class = "gray-font">(2003)</div>
-</span></p>
+<span>Data toolbox for reproducible research in computational Ecology, FRB- CESAB, Montpellier, France </span>
+<span class="gray-font">(2023)</span><br>
+<span>Field Methods in Tropical Ecology and Conservation, Los Guatuzos, Nicaragua. University of Missouri at St. Louis, St Louis Zoo</span>
+<span class = "gray-font">(2005)</span><br>
+<span>Diploma in public science communication. Universidad Nacional Autónoma de México, Mexico <span class = "gray-font">(2003)</span><br>
 
 ## Languages
-<span>Spanish <div class = "gray-font">(native)</div>, 
-English <div class = "gray-font">(fluent)</div>, 
-French <div class = "gray-font">(fluent)</div></span>
+<span>Spanish <span class = "gray-font">(native)</span>
+<span>, English <span class = "gray-font">(fluent)</span>
+<span>, French <span class = "gray-font">(fluent)</span>
