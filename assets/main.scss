@@ -131,16 +131,26 @@
   }
 }
 
-/* Font formatting */
+/* Font formatting (for CV) */
 .gray-italic {
-    color: gray;
-    font-style: italic;
-    opacity: 0.6
+  color: gray;
+  font-style: italic;
+  opacity: 0.6;
+  margin: 0;
 }
 
 .gray-font {
   color: gray;
-  opacity: 0.6
+  opacity: 0.6;
+  margin: 0;
+}
+
+.job-title {
+    margin-bottom: 0;
+}
+
+.description {
+    margin: 0;
 }
 
 /* Image formatting */
