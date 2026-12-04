@@ -56,5 +56,3 @@ Diploma in public science communication. Universidad Nacional Autónoma de Méxi
 
 ## Languages
 Spanish (native), English (fluent), French (fluent)
-
-
