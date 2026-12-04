@@ -17,5 +17,3 @@ header_pages:
     title: Publications
   - page: cv.md
     title: CV
-  - page: contact.md
-    title: Contact
