@@ -15,13 +15,13 @@ permalink: /cv/
 <div class = "gray-font">Apr 2022 –Dec 2022</div></p>
 
 <p><h3 class="job-title">Postdoctoral fellow</h3>
-<div class="description">GIS multi-criteria evaluation and spatial modelling to study the risk of Ebola virus transmission in Guinea </div>
+<div class="description">GIS multi-criteria evaluation and spatial modelling to study the risk of Ebola virus transmission in Guinea. </div>
 <div class="gray-italic">Université de Montpellier - UMR TETIS, Montpellier, France.</div>
 <div class = "gray-font">Feb 2020 – May 2021</div></p>
 
 <p><h3 class="job-title">Postdoctoral fellow</h3>
 <div class="description">Methods for assessing genotoxicity in seabirds and humans.</div>
-<div class="gray-italic">Biological Research Center of the Northwest, CIBNOR - BCS, Mexico.</div>
+<div class="gray-italic">Centro de Investigaciones Biológicas del Noroeste (CIBNOR) - BCS, Mexico.</div>
 <div class = "gray-font">Jan 2015 - Aug 2016</div></p>
 
 <p><h3 class="job-title">Research assistant </h3>
@@ -41,20 +41,20 @@ permalink: /cv/
 
 ## Education
 <h3 class="job-title">Advanced Masters in GIS for land use planning (MS SILAT)</h3>
-<div class="gray-italic">AgroParisTech, Montpellier, France (2018-2019) </div>
+<div class="gray-italic">AgroParisTech, Montpellier, France (2018-2019) </div><br>
 
 <h3 class="job-title">PhD in Ecology</h3>
-<div class="gray-italic">University of Leeds, Leeds, United Kingdom (2006-2010) </div>
+<div class="gray-italic">University of Leeds, Leeds, United Kingdom (2006-2010) </div><br>
 
 <h3 class="job-title">Bsc in Biology </h3>
 <div class="gray-italic">Universidad Nacional Autónoma de México, Mexico City, Mexico (1996-2001) </div><br>
 
 ## Other courses
-<span>Data toolbox for reproducible research in computational Ecology, FRB- CESAB, Montpellier, France </span>
+- <span>Data toolbox for reproducible research in computational Ecology, FRB- CESAB, Montpellier, France </span>
 <span class="gray-font">(2023)</span><br>
-<span>Field Methods in Tropical Ecology and Conservation, Los Guatuzos, Nicaragua. University of Missouri at St. Louis, St Louis Zoo</span>
+- <span>Field Methods in Tropical Ecology and Conservation, Los Guatuzos, Nicaragua. University of Missouri at St. Louis, St Louis Zoo</span>
 <span class = "gray-font">(2005)</span><br>
-<span>Diploma in public science communication. Universidad Nacional Autónoma de México, Mexico <span class = "gray-font">(2003)</span><br>
+- <span>Diploma in public science communication. Universidad Nacional Autónoma de México, Mexico <span class = "gray-font">(2003)</span><br>
 
 ## Languages
 <span>Spanish <span class = "gray-font">(native)</span>
