@@ -41,11 +41,11 @@ permalink: /cv/
 
 ## Education
 <h3 class="job-title">Advanced Masters in GIS for land use planning (MS SILAT)</h3>
-<div class="gray-italic">AgroParisTech, Montpellier, France (2018-2019) </div><br>
+<div class="gray-italic" style="margin-top: 0; margin-bottom: 5px; >AgroParisTech, Montpellier, France (2018-2019) </div>
 <h3 class="job-title">PhD in Ecology</h3>
-<div class="gray-italic">University of Leeds, Leeds, United Kingdom (2006-2010) </div><br>
+<div class="gray-italic" style="margin-top: 0; margin-bottom: 5px; >University of Leeds, Leeds, United Kingdom (2006-2010) </div>
 <h3 class="job-title">Bsc in Biology </h3>
-<div class="gray-italic">Universidad Nacional Autónoma de México, Mexico City, Mexico (1996-2001) </div><br>
+<div class="gray-italic" style="margin-top: 0; margin-bottom: 5px; >Universidad Nacional Autónoma de México, Mexico City, Mexico (1996-2001)</div>
 
 ## Other courses
 - <span>Data toolbox for reproducible research in computational Ecology, FRB- CESAB, Montpellier, France </span>
