@@ -6,5 +6,47 @@ permalink: /cv/
 ## Professional Experience
 <h3 class="job-title">#DigitAg Postdoctoral fellow</h3>
 <div class="description">Integration of heterogenous data for simulation of livestock – wildlife contacts.</div>
-<div class="gray-italic">CIRAD – UMR TETIS, Montpellier, A. Tran.</div>
+<div class="gray-italic">CIRAD – UMR TETIS, Montpellier, France.</div>
 <div class = "gray-font">Oct 2023 - Apr 2025</div>
+
+<h3 class="job-title">Research associate</h3>
+<div class="description">Spatial dynamic modelling of fruit bat movements in a changing forest landscape. </div>
+<div class="gray-italic">INRAE – UMR TETIS, Montpellier, France.</div>
+<div class = "gray-font">Apr 2022 –Dec 2022</div>
+
+<h3 class="job-title">Postdoctoral fellow</h3>
+<div class="description">GIS multi-criteria evaluation and spatial modelling to study the risk of Ebola virus transmission in Guinea </div>
+<div class="gray-italic">Université de Montpellier - UMR TETIS, Montpellier, France.</div>
+<div class = "gray-font">Feb 2020 – May 2021</div>
+
+<h3 class="job-title">Postdoctoral fellow</h3>
+<div class="description">Methods for assessing genotoxicity in seabirds and humans.</div>
+<div class="gray-italic">Biological Research Center of the Northwest, CIBNOR - BCS, Mexico.</div>
+<div class = "gray-font">Jan 2015 - Aug 2016</div>
+
+<h3 class="job-title">Research assistant </h3>
+<div class="description">Population survey, health status and alarm calls in Paridae.</div>
+<div class="gray-italic">Seoul National University, Seoul, South Korea.</div>
+<div class = "gray-font">Apr 2013 - Oct 2013</div>
+
+<h3 class="job-title">BK1 Postdoctoral fellow </h3>
+<div class="description">Microbial community ecology of soils and amphibian skin.</div>
+<div class="gray-italic">Seoul National University, Seoul, South Korea.</div>
+<div class = "gray-font">Aug 2011 – Feb 2013</div>
+
+<h3 class="job-title">Research assistant</h3>
+<div class="description">Population survey of Paridae.</div>
+<div class="gray-italic">Seoul National University, Seoul, South Korea.</div>
+<div class = "gray-font">Jun 2011 - Aug 2011</div>
+
+## Education
+<h3 class="job-title">Advanced Masters in GIS for land use planning (MS SILAT)</h3>
+<div class="gray-italic">AgroParisTech, Montpellier, France (2018-2019) </div>
+
+<h3 class="job-title">PhD in Ecology</h3>
+<div class="gray-italic">University of Leeds, Leeds, United Kingdom (2006-2010) </div>
+
+<h3 class="job-title">Bsc in Biology </h3>
+<div class="gray-italic">Universidad Nacional Autónoma de México, Mexico City, Mexico (1996-2001) </div>
+
+
