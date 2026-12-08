@@ -48,22 +48,22 @@ permalink: /cv/
 <div class="gray-italic" style="margin-top: 0; margin-bottom: 5px;">Universidad Nacional Autónoma de México, Mexico City, Mexico (1996-2001)</div>
 
 ## Others
-- <span>Master and PhD students on statistical analysis, scientific writing, fieldwork and wildlife surveys </span>
+- <span>Supervision of master and PhD students on statistical analysis, scientific writing, fieldwork and wildlife surveys </span>
 <span class="gray-font">(Seoul National University, University of Leeds, CIBNOR)</span><br>
 - <span>Practical Teaching Assistant *Basic statistics in R* </span>
 <span class="gray-font">(University of Leeds)</span><br>
 - <span>Reviewer for Molecular Ecology, Marine Biology & Scientific Reports </span>
 - <span>Workshop for park rangers on seabird population survey </span>
 <span class="gray-font">(Galapagos National Park)</span><br>
-- <span>Workshop for on climate change for local stakeholders </span>
+- <span>Workshop on climate change for local stakeholders </span>
 <span class="gray-font">(Hwange National Park)</span><br>
 - <span>Field assistant on behavioural ecology of seabirds </span>
 <span class="gray-font">(Instituto de Ecología, UNAM; Institute of Biodiversity, Animal Health & Comparative Medicine, University of Glasgow</span><br>
 - <span>Field assistant on cognitive abilities in ravens </span>
-<span class="gray-font">Konrad Lorenz Forschungstelle für Ethologie</span><br>
+<span class="gray-font">(Konrad Lorenz Forschungstelle für Ethologie)</span><br>
 - <span>Oral and poster presentations in International Conferences  </span>
 - <span>Popular science presentations and festivals </span>
-<span class="gray-font">Mexico, France</span><br>
+<span class="gray-font">(Mexico, France)</span><br>
 
 ## Other courses
 - <span>Data toolbox for reproducible research in computational Ecology, FRB- CESAB, Montpellier, France </span>
